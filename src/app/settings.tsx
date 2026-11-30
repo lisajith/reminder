@@ -210,7 +210,7 @@ export default function SettingsScreen() {
               style={styles.avatar}
             >
               <Image
-                source={require("@/assets/images/creator-avatar.png")}
+                source={require("@/assets/images/creator-avatar.jpeg")}
                 style={styles.avatarImage}
                 resizeMode="cover"
               />
